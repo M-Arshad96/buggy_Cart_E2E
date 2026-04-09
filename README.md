@@ -1,4 +1,4 @@
-# GoQuant – Playwright QA Automation Assignment
+#  Playwright QA Automation 
 
 ## Project Overview
 
